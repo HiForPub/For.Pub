@@ -106,20 +106,6 @@
                 "icon": "./icon/lobehub.svg",
                 "tags": ["本地","开源"],
                 "desc": "面向工作与生活的协作式Agent平台，多模型与多模态支持"
-            },
-            {
-                "title": "nexu",
-                "link": "https://nexu.io/zh",
-                "icon": "./icon/nexu.svg",
-                "tags": ["开源","免费"],
-                "desc": "OpenClaw龙虾开源客户端，模型自由选，数据100%本地，完全免费"
-            },
-            {
-                "title": "HiClaw",
-                "link": "https://hiclaw.io",
-                "icon": "./icon/hiclaw.svg",
-                "tags": ["本地","开源"],
-                "desc": "开源多Agent协同操作系统，协调多个Worker Agent完成复杂任务"
             }
         ]
     },
@@ -1172,7 +1158,7 @@
             },
             {
                 "title": "WampServer",
-                "link": "https://www.wampserver.com",
+                "link": "https://wampserver.aviatechno.net",
                 "icon": "./icon/wampserver.svg",
                 "tags": ["Web开发环境","WAMP"],
                 "desc": "Windows平台上的免费PHP开发环境集成包"
