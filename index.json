@@ -39,7 +39,7 @@
             },
             {
                 "title": "ArkClaw",
-                "link": "https://www.volcengine.com/experience/ark?mode=claw",
+                "link": "https://exp.volcengine.com/ark/claw",
                 "icon": "./icon/volcengine.svg",
                 "tags": ["云端"],
                 "desc": "火山引擎云端AI智能体，聚焦个人事务与简单办公任务的自动化"
