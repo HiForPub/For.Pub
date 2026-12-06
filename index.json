@@ -32,7 +32,7 @@
             },
             {
                 "title": "JVS Claw",
-                "link": "https://jvsclaw.aliyun.com/",
+                "link": "https://jvsclaw.aliyun.com",
                 "icon": "./icon/jvsclaw.svg",
                 "tags": ["云端","本地"],
                 "desc": "阿里云旗下安全养虾，云端&本地均可一键部署，三端互通实时同步"
@@ -46,7 +46,7 @@
             },
             {
                 "title": "Xiaomi MiMo Claw",
-                "link": "https://aistudio.xiaomimimo.com/",
+                "link": "https://aistudio.xiaomimimo.com",
                 "icon": "./icon/xiaomimimo.svg",
                 "tags": ["云端"],
                 "desc": "小米旗下AI助手，自研‌MiMo大模型，集成WebOffice在线文档预览"
@@ -184,7 +184,7 @@
             },
             {
                 "title": "Gemini",
-                "link": "https://gemini.google.com/",
+                "link": "https://gemini.google.com",
                 "icon": "./icon/gemini.svg",
                 "tags": ["个人助理"],
                 "desc": "Google旗下生成式AI聊天机器人，帮助写作、规划和开展头脑风暴等"
