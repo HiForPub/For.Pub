@@ -31,11 +31,11 @@
                 "desc": "一键云端部署，自动接入飞书机器人，提供原版OpenClaw完整能力"
             },
             {
-                "title": "JVS Claw",
-                "link": "https://jvsclaw.aliyun.com",
-                "icon": "./icon/jvsclaw.svg",
-                "tags": ["云端","本地"],
-                "desc": "阿里云旗下安全养虾，云端&本地均可一键部署，三端互通实时同步"
+                "title": "Qoder",
+                "link": "https://qoder.cn",
+                "icon": "./icon/qoder.svg",
+                "tags": ["本地"],
+                "desc": "阿里云旗下AI编程，提供智能代码补全、对话编程、自动代码生成等功能"
             },
             {
                 "title": "ArkClaw",
