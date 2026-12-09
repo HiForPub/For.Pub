@@ -18,7 +18,7 @@
             },
             {
                 "title": "MaxClaw",
-                "link": "https://agent.minimaxi.com/max-claw",
+                "link": "https://agent.minimax.cn/max-claw",
                 "icon": "./icon/maxclaw.svg",
                 "tags": ["云端"],
                 "desc": "基于OpenClaw的云端AI助手服务，接入MiniMax模型，无需自备服务器或API Key"
@@ -45,18 +45,18 @@
                 "desc": "火山引擎云端AI智能体，聚焦个人事务与简单办公任务的自动化"
             },
             {
-                "title": "Xiaomi MiMo Claw",
-                "link": "https://aistudio.xiaomimimo.com",
+                "title": "MiMo Claw",
+                "link": "https://mimo.mi.com/studio/",
                 "icon": "./icon/xiaomimimo.svg",
                 "tags": ["云端"],
-                "desc": "小米旗下AI助手，自研‌MiMo大模型，集成WebOffice在线文档预览"
+                "desc": "小米旗下AI助手，查资料、写代码、处理文件、盯着日程提醒"
             },
             {
-                "title": "AstronClaw",
-                "link": "https://agent.xfyun.cn/astron-claw/",
-                "icon": "./icon/astronclaw.svg",
-                "tags": ["云端"],
-                "desc": "讯飞星辰Agent智能体开发平台，助力开发者快速搭建生产级智能体"
+                "title": "AStudio",
+                "link": "https://agent.xfyun.cn",
+                "icon": "./icon/astudio.svg",
+                "tags": ["本地"],
+                "desc": "科大讯飞旗下全场景AI工作台，支持AI规划并执行任务，交付文档、代码"
             },
             {
                 "title": "有道LobsterAI",
@@ -67,17 +67,17 @@
             },
             {
                 "title": "AutoClaw澳龙",
-                "link": "https://autoglm.zhipuai.cn/autoclaw/",
+                "link": "https://autoclaw.zhipuai.cn",
                 "icon": "./icon/autoclaw.svg",
                 "tags": ["本地"],
-                "desc": "智谱旗下AI助手，让复杂任务在飞书对话框中自动达成"
+                "desc": "智谱旗下通用AI Agent，能跨文件、浏览器和各类工具持续工作"
             },
             {
                 "title": "WorkBuddy",
                 "link": "https://www.workbuddy.cn",
                 "icon": "./icon/workbuddy.svg",
                 "tags": ["本地"],
-                "desc": "腾讯旗下AI办公工作台，一句话指令自主规划并交付完整结果"
+                "desc": "腾讯旗下全场景AI办公工作台。连接腾讯办公生态，交付完整成果"
             },
             {
                 "title": "EasyClaw",
