@@ -149,7 +149,7 @@
             },
             {
                 "title": "百度文心助手",
-                "link": "https://chat.baidu.com",
+                "link": "https://wenxin.baidu.com",
                 "icon": "./icon/wenxin.svg",
                 "tags": ["办公学习"],
                 "desc": "百度旗下AI助手，覆盖公文写作、学术论文、创意策划、代码编程等丰富场景"
@@ -225,10 +225,10 @@
                 "desc": "ChatGPT提供的AI编程工具，能为开发者自主执行任务的智能体"
             },
             {
-                "title": "Cursor",
-                "link": "https://cursor.com",
+                "title": "Grok Build",
+                "link": "https://grok.com/product/build",
                 "icon": "./icon/cursor.svg",
-                "tags": ["AI编程"],
+                "tags": ["AI编程","Cursor"],
                 "desc": "AI编辑器和编码智能体， 深度集成大语言模型，提升程序开发效率"
             },
             {
