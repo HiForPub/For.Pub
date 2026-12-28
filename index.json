@@ -1094,6 +1094,13 @@
                 "desc": "经典的SSH和Telnet客户端，支持多种网络协议"
             },
             {
+                "title": "Nexus Shell",
+                "link": "https://nexusshell.app/",
+                "icon": "./icon/nexus-shell.svg",
+                "tags": ["SSH","终端工具"],
+                "desc": "Mac 多标签 SSH 终端，基础功能限个人非商业免费使用，SFTP 和 Docker 管理需 Pro 或有效试用"
+            },
+            {
                 "title": "GitHub",
                 "link": "https://github.com",
                 "icon": "./icon/github.svg",
