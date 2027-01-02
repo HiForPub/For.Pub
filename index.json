@@ -785,6 +785,20 @@
                 "desc": "安全稳定的类Unix操作系统"
             },
             {
+                "title": "Armbian",
+                "link": "https://armbian.com/zh",
+                "icon": "./icon/armbian.svg",
+                "tags": ["ARM","单板计算机"],
+                "desc": "为ARM架构设计的轻量级Linux"
+            },
+            {
+                "title": "Raspberry Pi OS",
+                "link": "https://www.raspberrypi.com/software/operating-systems/",
+                "icon": "./icon/raspberrypi.svg",
+                "tags": ["树莓派","ARM"],
+                "desc": "针对树莓派硬件和ARM架构深度优化"
+            },
+            {
                 "title": "ChromeOS",
                 "link": "https://chromeos.google/intl/zh_cn/",
                 "icon": "./icon/chromeos.svg",
